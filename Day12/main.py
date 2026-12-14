@@ -50,11 +50,9 @@ while run_again != False :
         won = rounds(guess)
         count += 1
         x = count_max - count
-        if won :
+        if won == False:
             print(f"You have {x} More Chances To Guess The Number ")
-        if not won :
-            print("You Have Run Out of Guesses")
-
+        
 
     print(f"The Correct Number is {number}\n")
     again = input("Do you want to play again ? Type (yes or no) :").lower()
