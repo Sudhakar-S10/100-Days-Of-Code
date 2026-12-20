@@ -11,7 +11,7 @@ Unlike the previous version, this project uses separate classes to manage the me
 - Importing Custom Python Modules
 
 ## Demo
-![Demo](oop-coffee-machine.gif)
+![Demo](OOP-Coffee-Machine.gif)
 
 ## Source Code
 - [main.py](main.py)
