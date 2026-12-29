@@ -4,6 +4,6 @@
 - Relative and Absolute File Paths
 - Add a High Score to the Snake Game
 ## Snake Game with a High Score
-![day24](.gif)
+![day24](Snake-Game.gif)
 ## Mail Merge
-![day24(2)](.gif)
+![day24(2)](mail-merge.jpg)
